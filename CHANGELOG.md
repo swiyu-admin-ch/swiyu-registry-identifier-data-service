@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.4.3
+
+### Changed
+
+- Re-create the Snyk ignore for SNYK-JAVA-ORGGLASSFISHJAXB-20883142 (CVE-2026-92877, XXE in jaxb-core); 4.0.9 is still the latest release and no fix is published, re-verified on 2026-12-08
+
+## 1.4.2
+
+### Changed
+
+- Upgrade ch.admin.bit.jeap:jeap-spring-boot-parent from 42.0.0 to 42.3.0
+- Remove the stale jaxb-core Snyk ignore SNYK-JAVA-ORGGLASSFISHJAXB-20883142, which no longer matches any
+  finding (the dependency tree no longer contains jaxb-core)
+- Re-scan the dependency tree and the container image with Snyk: no open high or critical findings
+
 ## 1.4.1
 
 ### Changed
