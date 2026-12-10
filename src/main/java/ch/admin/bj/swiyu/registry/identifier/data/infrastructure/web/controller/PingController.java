@@ -17,11 +17,11 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @AllArgsConstructor
-@Tag(name = "Ping Controller", description = "Checks that the service is up")
+@Tag(name = "Ping Controller", description = "Answers with HTTP 200")
 public class PingController {
 
     @GetMapping(value = "/ping", produces = MediaType.TEXT_PLAIN_VALUE)
-    @Operation(summary = "IF-003.003 - Check that the service is up")
+    @Operation(summary = "IF-003.003 - Answers with HTTP 200")
     @ApiResponse(responseCode = "200", description = "Success")
     public ResponseEntity<Void> ping() {
         return ResponseEntity.ok().build();

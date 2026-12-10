@@ -10,7 +10,7 @@
 
     <groupId>ch.admin.bj.swiyu</groupId>
     <artifactId>swiyu-registry-identifier-data-service</artifactId>
-    <version>1.4.3-SNAPSHOT</version>
+    <version>1.4.4-SNAPSHOT</version>
 
     <parent>
         <groupId>ch.admin.bit.jeap</groupId>
