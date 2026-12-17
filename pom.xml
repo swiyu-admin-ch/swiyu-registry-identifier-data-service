@@ -10,13 +10,13 @@
 
     <groupId>ch.admin.bj.swiyu</groupId>
     <artifactId>swiyu-registry-identifier-data-service</artifactId>
-    <version>1.4.8-SNAPSHOT</version>
+    <version>1.4.9-SNAPSHOT</version>
 
     <parent>
         <groupId>ch.admin.bit.jeap</groupId>
         <artifactId>jeap-spring-boot-parent</artifactId>
         <!-- Attention when updating: always check if some overrides in CVE-OVERRIDES section can be removed  -->
-        <version>42.8.0</version>
+        <version>42.9.0</version>
         <relativePath /> <!-- lookup parent from repository -->
     </parent>
 
@@ -49,6 +49,20 @@
                 <groupId>org.glassfish.jaxb</groupId>
                 <artifactId>txw2</artifactId>
                 <version>4.0.10</version>
+            </dependency>
+            <!-- Override Jackson 3 to >= 3.3.1 to fix SNYK-JAVA-TOOLSJACKSONCORE-24426172 (high, inefficient
+                 algorithmic complexity) in tools.jackson.core:jackson-databind 3.2.4 managed by the jEAP
+                 parent. Core and databind are pinned together to keep the Jackson 3 family consistent.
+                 Remove when the parent manages Jackson >= 3.3.1. -->
+            <dependency>
+                <groupId>tools.jackson.core</groupId>
+                <artifactId>jackson-core</artifactId>
+                <version>3.3.1</version>
+            </dependency>
+            <dependency>
+                <groupId>tools.jackson.core</groupId>
+                <artifactId>jackson-databind</artifactId>
+                <version>3.3.1</version>
             </dependency>
             <!-- CVE-OVERRIDES End -->
         </dependencies>
