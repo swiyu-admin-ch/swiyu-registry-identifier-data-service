@@ -10,13 +10,13 @@
 
     <groupId>ch.admin.bj.swiyu</groupId>
     <artifactId>swiyu-registry-identifier-data-service</artifactId>
-    <version>1.4.10-SNAPSHOT</version>
+    <version>1.4.11-SNAPSHOT</version>
 
     <parent>
         <groupId>ch.admin.bit.jeap</groupId>
         <artifactId>jeap-spring-boot-parent</artifactId>
         <!-- Attention when updating: always check if some overrides in CVE-OVERRIDES section can be removed  -->
-        <version>43.1.0</version>
+        <version>44.1.0</version>
         <relativePath /> <!-- lookup parent from repository -->
     </parent>
 
@@ -34,16 +34,6 @@
     <dependencyManagement>
         <dependencies>
             <!-- CVE-OVERRIDES Start -->
-            <dependency>
-                <groupId>tools.jackson.core</groupId>
-                <artifactId>jackson-core</artifactId>
-                <version>3.3.1</version>
-            </dependency>
-            <dependency>
-                <groupId>tools.jackson.core</groupId>
-                <artifactId>jackson-databind</artifactId>
-                <version>3.3.1</version>
-            </dependency>
             <!-- CVE-OVERRIDES End -->
         </dependencies>
     </dependencyManagement>
