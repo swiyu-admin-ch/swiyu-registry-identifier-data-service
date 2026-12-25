@@ -29,6 +29,13 @@ class PingControllerIT {
 
     @Test
     void testPing_isReachableWithoutAuthentication() throws Exception {
-        mvc.perform(get(PING_URL)).andExpect(status().isOk()).andExpect(content().string(""));
+        // GIVEN
+        var pingUrl = PING_URL;
+
+        // WHEN
+        var result = mvc.perform(get(pingUrl));
+
+        // THEN
+        result.andExpect(status().isOk()).andExpect(content().string(""));
     }
 }

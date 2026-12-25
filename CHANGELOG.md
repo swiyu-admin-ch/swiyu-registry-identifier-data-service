@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.4.12
+
+### Changed
+
+- Replace the two-step DID lookup with a single left-join query returning a read projection
+
 ## 1.4.11
 
 ### Changed
@@ -33,7 +39,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Override tools.jackson.core:jackson-core and jackson-databind to 3.3.1 to remediate SNYK-JAVA-TOOLSJACKSONCORE-24426172 (high)
+- Override tools.jackson.core:jackson-core and jackson-databind to 3.3.1 to remediate
+  SNYK-JAVA-TOOLSJACKSONCORE-24426172 (high)
 
 ## 1.4.8
 
@@ -43,7 +50,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Upgrade org.glassfish.jaxb:jaxb-runtime, jaxb-core and txw2 from 4.0.9 to 4.0.10 to remediate SNYK-JAVA-ORGGLASSFISHJAXB-20883142 (CVE-2026-92877) and drop the Snyk ignore
+- Upgrade org.glassfish.jaxb:jaxb-runtime, jaxb-core and txw2 from 4.0.9 to 4.0.10 to remediate
+  SNYK-JAVA-ORGGLASSFISHJAXB-20883142 (CVE-2026-92877) and drop the Snyk ignore
 
 ## 1.4.7
 
@@ -74,7 +82,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Re-create the Snyk ignore for SNYK-JAVA-ORGGLASSFISHJAXB-20883142 (CVE-2026-92877, XXE in jaxb-core); 4.0.9 is still the latest release and no fix is published, re-verified on 2026-12-08
+- Re-create the Snyk ignore for SNYK-JAVA-ORGGLASSFISHJAXB-20883142 (CVE-2026-92877, XXE in jaxb-core); 4.0.9 is still
+  the latest release and no fix is published, re-verified on 2026-12-08
 
 ## 1.4.2
 
@@ -155,7 +164,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update com.tngtech.archunit:archunit-junit5 from 1.5.0 to 1.5.1
 - Update ch.admin.bit.jeap:jeap-spring-boot-parent from 41.37.0 to 41.41.0
 
-
 ## 1.3.22
 
 ### Changed
@@ -196,42 +204,50 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Upgrade the jEAP Spring Boot parent from 41.28.0 to 41.30.0 and remove the obsolete Jackson overrides: the parent now manages Jackson 2.22.4 / 3.2.4
+- Upgrade the jEAP Spring Boot parent from 41.28.0 to 41.30.0 and remove the obsolete Jackson overrides: the parent now
+  manages Jackson 2.22.4 / 3.2.4
 
 ## 1.3.16
 
 ### Changed
 
-- Upgrade the jEAP Spring Boot parent from 41.23.0 to 41.28.0 and remove the obsolete Tomcat and PostgreSQL overrides: the parent now manages Tomcat 11.0.27 and PostgreSQL 42.7.14
+- Upgrade the jEAP Spring Boot parent from 41.23.0 to 41.28.0 and remove the obsolete Tomcat and PostgreSQL overrides:
+  the parent now manages Tomcat 11.0.27 and PostgreSQL 42.7.14
 
 ### Fixed
 
-- Override Jackson to 2.22.4 / 3.2.4 to fix the critical deserialization findings SNYK-JAVA-COMFASTERXMLJACKSONCORE-21761837 and SNYK-JAVA-TOOLSJACKSONCORE-21761838
+- Override Jackson to 2.22.4 / 3.2.4 to fix the critical deserialization findings
+  SNYK-JAVA-COMFASTERXMLJACKSONCORE-21761837 and SNYK-JAVA-TOOLSJACKSONCORE-21761838
 
 ## 1.3.15
 
 ### Fixed
 
-- Override the embedded Tomcat to 11.0.27 to fix six Snyk findings on Tomcat 11.0.25 (four critical and two high, including CVE-2026-101356 and CVE-2026-101296); 11.0.26 was no longer sufficient
+- Override the embedded Tomcat to 11.0.27 to fix six Snyk findings on Tomcat 11.0.25 (four critical and two high,
+  including CVE-2026-101356 and CVE-2026-101296); 11.0.26 was no longer sufficient
 
 ## 1.3.14
 
 ### Changed
 
-- Upgrade the jEAP Spring Boot parent from 41.3.0 to 41.23.0 and remove the jackson CVE overrides: the parent now manages the same fixed releases (jackson 2.22.3 / 3.2.3), so the overrides are no longer needed
+- Upgrade the jEAP Spring Boot parent from 41.3.0 to 41.23.0 and remove the jackson CVE overrides: the parent now
+  manages the same fixed releases (jackson 2.22.3 / 3.2.3), so the overrides are no longer needed
 
 ## 1.3.13
 
 ### Fixed
 
-- Override PostgreSQL JDBC driver to 42.7.14 to fix Snyk high severity finding SNYK-JAVA-ORGPOSTGRESQL-20571163 (not failing securely / 'failing open')
-- Ignore Snyk high severity finding SNYK-JAVA-ORGGLASSFISHJAXB-20883142 (XXE injection); no fixed jaxb-runtime release exists yet
+- Override PostgreSQL JDBC driver to 42.7.14 to fix Snyk high severity finding SNYK-JAVA-ORGPOSTGRESQL-20571163 (not
+  failing securely / 'failing open')
+- Ignore Snyk high severity finding SNYK-JAVA-ORGGLASSFISHJAXB-20883142 (XXE injection); no fixed jaxb-runtime release
+  exists yet
 
 ## 1.3.12
 
 ### Fixed
 
-- Override Tomcat to 11.0.26 to fix Snyk critical severity finding SNYK-JAVA-ORGAPACHETOMCATEMBED-20552494 (authentication bypass by alternate name)
+- Override Tomcat to 11.0.26 to fix Snyk critical severity finding SNYK-JAVA-ORGAPACHETOMCATEMBED-20552494
+  (authentication bypass by alternate name)
 
 ## 1.3.11
 
@@ -267,7 +283,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Update dependencies: jeap-spring-boot-parent 41.3.0, postgres 17.11, spotless-maven-plugin 3.10.2, archunit-junit5 1.5.0
+- Update dependencies: jeap-spring-boot-parent 41.3.0, postgres 17.11, spotless-maven-plugin 3.10.2, archunit-junit5
+  1.5.0
 
 ## 1.3.5
 
@@ -281,7 +298,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Upgrade jeap-spring-boot-parent -> 40.1.0
 
-
 ## 1.3.3
 
 ### Changed
@@ -294,7 +310,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Migrate to Spring Boot 4 (jeap-spring-boot-parent 33.11.0 -> 36.1.1)
 - Bump logback override to 1.5.38 (parent's default 1.5.34 still exposed CVE-2026-13006)
-- Override tomcat-embed to 11.0.23 to resolve CVE-2026-55955 (parent's default 11.0.22 was still affected); remove now-obsolete Snyk ignore
+- Override tomcat-embed to 11.0.23 to resolve CVE-2026-55955 (parent's default 11.0.22 was still affected); remove
+  now-obsolete Snyk ignore
 
 ## 1.3.1
 
@@ -390,7 +407,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update com.diffplug.spotless:spotless-maven-plugin from 3.0.0 to 3.1.0
 - Update ch.admin.bit.jeap:jeap-spring-boot-parent from 27.2.0 to 28.3.0
 
-
 ## 1.1.13
 
 ### Changed
@@ -403,7 +419,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update org.apache.maven.plugins:maven-surefire-plugin from 3.5.2 to 3.5.4
 - Update com.diffplug.spotless:spotless-maven-plugin from 2.45.0 to 3.0.0
 - Update ch.admin.bit.jeap:jeap-spring-boot-parent from 26.68.0 to 27.2.0
-
 
 ## 1.1.12
 
